@@ -1,6 +1,6 @@
 In order to configure the database, usernames and passwords it is neccessary to create a properties file and point prolod to this file via a system property. You can find a default configuration in src/de/hpi/fgis/ldp/config.
 
-## Eclipse:
+## Eclipse
 
 Edit the launch configuration and add as vm argument:
 
