@@ -11,3 +11,5 @@ Edit the launch configuration and add as _vm argument_:
 create a file _bin/setenv.bat_ in the tomcat directory and insert the following:
 
 `set "CATALINA_OPTS=%CATALINA_OPTS% -Dprolod.properties=<file>"`
+
+TODO: link to internal hpi config
