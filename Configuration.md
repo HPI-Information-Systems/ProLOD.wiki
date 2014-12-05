@@ -7,7 +7,7 @@ Edit the launch configuration and add as _vm argument_:
 `-Dprolod.properties=<file>`
 
 ## Tomcat
-### windows
+### Windows
 create a file _bin/setenv.bat_ in the tomcat directory and insert the following:
 
 `set CATALINA_OPTS=%CATALINA_OPTS% -Dprolod.properties=<file>`
