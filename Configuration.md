@@ -15,8 +15,6 @@ create a file _bin/setenv.bat_ in the tomcat directory and insert the following:
 ### Linux
 create a file _bin/setenv.sh_ in the tomcat directory and insert the following:
 
-`export CATALINA_OPTS="$CATALINA_OPTS -Dprolod.properties=<file>"`
-
-
+`export CATALINA_OPTS="$CATALINA_OPTS -Dprolod.properties=<pathtofile><file>"`
 
 TODO: link to internal hpi config
